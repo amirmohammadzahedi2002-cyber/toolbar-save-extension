@@ -1,0 +1,20 @@
+{
+  "name": "Nobitex Drawing Saver",
+  "description": "Saves and loads drawing tool indicators on Nobitex.",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://nobitex.ir/panel/exchange/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
